@@ -22,3 +22,5 @@ O protótipo foca em manter o usuário sempre ciente de sua situação financeir
 
 ## Ferramenta Utilizada
 * [Miro](https://miro.com/)
+* <img width="1600" height="926" alt="WhatsApp Image 2026-05-10 at 21 09 04" src="https://github.com/user-attachments/assets/e2760f46-544a-44be-b889-380f0e04777f" />
+
